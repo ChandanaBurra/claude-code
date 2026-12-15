@@ -38,6 +38,7 @@ export type EnvironmentFields = {
   readonly linuxDistroVersion: string | undefined
   readonly linuxKernel: string | undefined
   readonly vcs: string | undefined
+  readonly linuxDistroId: string | undefined
   readonly version: string | undefined
   readonly versionBase: string | undefined
   readonly buildTime: string | undefined
